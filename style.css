@@ -1,0 +1,122 @@
+/* Header styling using ID selector */
+#site-header {
+    background-color: lightblue;
+    text-align: center;
+    padding: 20px;
+}
+
+/* Book cards styling using class selector */
+.book-card {
+    background-color: beige;
+    border: 2px solid black;
+    padding: 15px;
+    margin: 10px;
+}
+
+
+
+
+/* Task 5: Text, colours and units */
+
+/* Page background and body font */
+body {
+    font-family: Georgia, serif;
+    font-size: 17px;
+    line-height: 1.5;
+    background-color: beige;
+    margin: 0;
+}
+
+/* Main heading */
+h1 {
+    font-size: 3rem;
+    letter-spacing: 3px;
+}
+
+/* Section headings */
+h2 {
+    text-align: right;
+    text-decoration-line: underline;
+    text-decoration-style: dotted;
+}
+
+/* Header background using RGB colour */
+#site-header {
+    background-color: rgb(35, 55, 85);
+    color: white;
+    padding: 25px;
+    text-align: center;
+}
+
+/* Book prices using HSL colour */
+.book-card b {
+    color: hsl(145, 65%, 30%);
+    font-size: 1.2rem;
+}
+
+/* Each book card is 30% wide */
+.book-card {
+    width: 30%;
+    box-sizing: border-box;
+}
+
+/* Button padding using em */
+button {
+    padding: 0.7em 1.3em;
+}
+
+
+/* Task 6: Box model, list, buttons and icons */
+
+/* Book card design */
+.book-card {
+    border: 3px dashed #34495e;
+    border-radius: 12px;
+    padding: 15px;
+    margin: 10px;
+    display: inline-block;
+    vertical-align: top;
+    background-color: #fffaf0;
+}
+
+/* Contact list */
+ul {
+    list-style-type: square;
+}
+
+ul li {
+    margin-bottom: 10px;
+}
+
+/* Button design */
+button {
+    border: 2px solid #243b55;
+    border-radius: 20px;
+    background-color: #243b55;
+    color: white;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+/* Button hover effect */
+button:hover {
+    background-color: #e0a458;
+    color: #17202a;
+}
+
+/* Book icons */
+.book-card h3 {
+    color: #241fb7;
+    margin-right: 8px;
+}
+
+/* Contact icons */
+ul li i {
+    color: #243b55;
+    margin-right: 8px;
+}
+
+/* Task 7: CSS rule for book headings */
+.book-card h3 {
+    color: blue;
+}
